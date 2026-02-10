@@ -1,4 +1,4 @@
-O que é o controle de versão?
+## O que é o controle de versão?
 São ferramentas de software que ajudam as equipes de software a gerenciar as alterações ao código-fonte ao longo do tempo. Como os ambientes de desenvolvimento aceleraram, os sistemas de controle de versão ajudam as equipes de software a trabalhar de forma mais rápida e inteligente. O software de controle de versão mantém registro de todas as modificações no código em um tipo especial de banco de dados. Se um erro for cometido, os desenvolvedores podem voltar no tempo e comparar versões anteriores do código para ajudar a corrigir o erro enquanto diminuem interrupções para todos os membros da equipe.Se não for bem gerenciado, o uso de "branches" (ramos) pode resultar em versionamento obsoleto, forçando o retrabalho e desperdício de tempo em canteiros de obras ou projetos.
 
 VANTAGENS:
