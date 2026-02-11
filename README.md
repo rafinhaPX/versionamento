@@ -3,6 +3,8 @@ São ferramentas de software que ajudam as equipes de software a gerenciar as al
 
 VANTAGENS:
 
+VANTAGENS:
+
 Histórico Completo:
 ao longo do tempo, funcionando como um "álbum de fotos" do código.
 
